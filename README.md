@@ -11,8 +11,8 @@ I write software & design hardware. Linux-native, usually somewhere between user
 ## $ whoami
 ```
 user        : sakshyam sigdel
-role        : systems / infra engineer (in training)
-affiliation : university of southern mississippi, BS CE '28
+role        : SRE /Production Engineering Fellow, Researcher
+affiliation : Meta, University of Southern Mississippi, BS CE '28
 shell       : zsh  |  editor : nvim  |  wm : hyprland
 distro      : arch (btw)
 uptime      : 3y in CE, ask me again in 5
