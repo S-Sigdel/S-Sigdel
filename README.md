@@ -6,14 +6,14 @@
 
 **Computer Engineering** @ University of Southern Mississippi (`BS '28`) · Hattiesburg, MS
 
-I write software & design hardware. Linux-native, usually somewhere between userspace and the kernel. Currently a Production Engineering (SRE) Fellow at **Meta × MLH** and an undergraduate researcher in **CV & Agentic AI** at USM under Dr. Rabab Abdelfattah.
+I write software & design hardware. Linux-native, usually somewhere between userspace and the kernel. Ex fellow @ Meta and an undergraduate researcher in **CV & Agentic AI** at USM under Dr. Rabab Abdelfattah.
 
 ## $ whoami
 
 ```
-user        : sakshyam sigdel
-role        : SRE / Production Engineering Fellow, Researcher
-affiliation : Meta, University of Southern Mississippi, BS CE '28
+user        : Sakshyam Sigdel
+role        : Researcher
+affiliation : University of Southern Mississippi, BS CE '28
 shell       : zsh  |  editor : nvim  |  wm : hyprland
 distro      : arch (btw)
 uptime      : 3y in CE, ask me again in 5
